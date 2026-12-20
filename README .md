@@ -35,5 +35,5 @@ Olist Brazilian E-Commerce Public Dataset (Kaggle), reviews table: 99,224 review
 - Customers sometimes type without accents (for example "nao" and "não"). These were counted as separate words in the word count.
 
 ## Files
-- `olist-review-text-analysis.ipynb`: the Python notebook
+- `olist_review_text_analysis.ipynb`: the Python notebook
 - `themes.png`: chart of complaint themes
